@@ -29,4 +29,4 @@ flowchart LR
 
 > Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
 
--
+- Công cụ đọc trực tiếp `du-lieu/sql/0*.sql` nên chỉ thấy 6 cạnh tạo bảng trong pipeline; công cụ **không thấy** bước tiếp nhận dữ liệu từ đối tác `HK02` vào `thanh_toan` (nơi đổi đơn vị `VND` sang `nghin_VND`), **không thấy** nhánh `su_kien_ung_dung` trong `du-lieu/sql/phan-tich/dinh-nghia-c.sql`, và không tự nhận biết phép `SUM(t.so_tien)` ở `03_doanh_thu_theo_kenh.sql` là điểm làm sai lệch con số khi thiếu kiểm tra `don_vi`.
